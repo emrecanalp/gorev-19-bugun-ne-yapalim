@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Bugün Ne Yapalım?",
+    "slug": "bugun-ne-yapalim",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#312E81"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.emre.bugunneyapalim"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#4338CA"
+      },
+      "package": "com.emre.bugunneyapalim"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "Bugün Ne Yapalım, size günlük hayatınızda yapabileceğiniz basit ve eğlenceli aktiviteler öneren bir mobil uygulamadır. Tek bir butona basarak rastgele bir öneri alın ve gününüze renk katın!",
+    "primaryColor": "#4338CA"
+  }
+}
